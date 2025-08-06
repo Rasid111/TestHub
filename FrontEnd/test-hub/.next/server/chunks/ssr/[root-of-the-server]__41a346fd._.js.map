@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 5, "column": 0}, "map": {"version":3,"sources":["file:///home/Rasid/repos/TestHub/FrontEnd/test-hub/.next-internal/server/app/tests/page/actions.js%20%28server%20actions%20loader%29"],"sourcesContent":["export {default as '4016e287b405c54f1187f524a78eddcb4b3fc67665'} from 'ACTIONS_MODULE0'\nexport {metadata as '7f41f1f1a7d583fb45c725adef7731e62805632bbe'} from 'ACTIONS_MODULE0'\nexport {default as '00a1c856f3f53deab91ee1d318a6ed2440ed7716c1'} from 'ACTIONS_MODULE1'\n"],"names":[],"mappings":";AAAA;AAEA","debugId":null}},
+    {"offset": {"line": 54, "column": 0}, "map": {"version":3,"sources":["file:///home/Rasid/repos/TestHub/FrontEnd/test-hub/src/app/tests/page.tsx"],"sourcesContent":["export default function Tests() {\n    return (\n        <div>\n            <h1 className=\"text-2xl font-bold\">Tests Page</h1>\n            <p>Welcome to the Tests page. Here you can find various tests and quizzes.</p>\n        </div>\n    );\n}"],"names":[],"mappings":";;;;;AAAe,SAAS;IACpB,qBACI,8OAAC;;0BACG,8OAAC;gBAAG,WAAU;0BAAqB;;;;;;0BACnC,8OAAC;0BAAE;;;;;;;;;;;;AAGf","debugId":null}}]
+}

@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 6, "column": 0}, "map": {"version":3,"sources":[],"names":[],"mappings":"","debugId":null}},
+    {"offset": {"line": 18, "column": 0}, "map": {"version":3,"sources":["file:///home/Rasid/repos/TestHub/FrontEnd/test-hub/src/app/profile/page.tsx"],"sourcesContent":["const mockProfile = {\n    id: 1,\n    firstName: \"Jon\",\n    lastName: \"Doe\",\n    email: \"jon.doe@example.com\",\n    phoneNumber: \"+994515747288\",\n    avatarUrl: \"https://randomuser.me/api/portraits/men/1.jpg\",\n    bio: \"Frontend developer passionate about React and TypeScript.\",\n    location: \"San Francisco, CA\",\n    joined: \"2022-01-15\",\n    gender: \"Male\",\n    birthdate: new Date(2004, 11, 1, 0, 0, 0, 0),\n    university: {\n        name: \"Stanford University\",\n        location: \"Stanford, CA\",\n        degree: \"Bachelor of Science\",\n        major: \"Computer Science\",\n        graduationYear: 2024,\n    },\n};\nexport default function Page() {\n  return <></>;\n}\n"],"names":[],"mappings":";;;;;AAAA,MAAM,cAAc;IAChB,IAAI;IACJ,WAAW;IACX,UAAU;IACV,OAAO;IACP,aAAa;IACb,WAAW;IACX,KAAK;IACL,UAAU;IACV,QAAQ;IACR,QAAQ;IACR,WAAW,IAAI,KAAK,MAAM,IAAI,GAAG,GAAG,GAAG,GAAG;IAC1C,YAAY;QACR,MAAM;QACN,UAAU;QACV,QAAQ;QACR,OAAO;QACP,gBAAgB;IACpB;AACJ;AACe,SAAS;IACtB,qBAAO;AACT","debugId":null}}]
+}
